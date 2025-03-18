@@ -7,6 +7,8 @@ from database import init_db, save_code, save_feedback, get_code_stats, save_ver
 from utils import sanitize_input, generate_documentation, export_code
 import os
 import sqlite3 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 @app.route('/')
